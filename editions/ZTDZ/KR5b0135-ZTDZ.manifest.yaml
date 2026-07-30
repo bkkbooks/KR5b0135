@@ -23,18 +23,18 @@ entity_encoding:
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 assets:
   parts:
-  - {seq: 0, filename: KR5b0135_000-ZTDZ.yaml, hash: 'sha256:5b70b911a640223bd33f6c48ff2074df8ec519f658581744cf711807f840ce60'}
+  - {seq: 0, filename: KR5b0135_000-ZTDZ.yaml, hash: 'sha256:43e4f6702895644678a2e20728ae11bb59581e14b0d7410e20cbca131c0d2ada'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR5b0135_000-ZTDZ.markers.yaml, hash: 'sha256:ae729893e6a47e98a796b5d9832dafa335a1b490143c87f6818feb949acea57f'}
+  - {seq: 0, role: markers, filename: assets/KR5b0135_000-ZTDZ.markers.yaml, hash: 'sha256:42d7056df91de5a1a3da406b9c0a4bdfef039b7d4816dc50d0e1ac24764a97cc'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR5b0135_SJB_000-060855a
     span:
     - body
-    - 0
-    - 1069
+    - 3051
+    - 4120
   label: juan 000
   type: section
   level: 1
-hash: sha256:f7167d76e38e479036703b10d4b0e5d3b00d277b9f11a68eb1b24b5d598ca8cb
+hash: sha256:ebb3af61433b0261ff23193557402099db2fe8135acceb427fc0d9259aacec92
